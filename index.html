@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jeremy Zhao | Engineering & Leadership</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;width:min(88%,1170px);background:#faf9f4;color:#152e38;font:1rem/1.6 Arial,sans-serif}a{color:inherit;text-decoration:none}a:hover,summary:hover{color:#b43e21}header,nav,footer{display:flex;align-items:center;justify-content:space-between}header,footer{padding:24px 0;border-bottom:1px solid #bec5c1}nav{gap:32px}.brand{font:bold 1.55rem Georgia;letter-spacing:-1px}.brand span{color:#c84928}main{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:4%;padding:64px 0 74px}svg{width:100%;display:block}small{font:600 .8rem monospace;color:#aa4227;letter-spacing:.11em;text-transform:uppercase}h1,h2,h3{font:normal 3rem/1.1 Georgia,serif;letter-spacing:-.045em;margin:20px 0}h1{font-size:clamp(4rem,7.3vw,6.6rem);line-height:1.04}p{max-width:640px}main p{font-size:1.22rem;color:#395260;max-width:450px}.cta{display:inline-block;background:#163641;color:white;padding:12px 23px;border-radius:4px;margin:12px 22px 0 0}.cta:hover{background:#a63d22;color:white}.link{text-decoration:underline;text-underline-offset:6px}section{border-top:1px solid #889896;padding:32px 0 65px}h2{font-size:2.55rem;margin:0 0 30px}details{border-top:1px solid #cdd1cb}summary{cursor:pointer;list-style:none;padding:26px 0;display:grid;grid-template-columns:19% 1fr auto;align-items:center;font:1.75rem/1.22 Georgia;letter-spacing:-.025em}summary::-webkit-details-marker{display:none}summary:after{content:'+';font:1.7rem Arial}details[open] summary:after{content:'−'}article{margin:0 0 45px 19%;font:1.23rem/1.65 Georgia}article p:first-child{margin-top:0}#about{display:grid;grid-template-columns:35% auto;font-size:1.15rem}#about p:first-child{margin-top:0}footer{border-top:1px solid #bbc3bd;font-size:.9rem}
+@media(max-width:800px){main,#about{display:block}main{padding:42px 0}svg{margin-top:40px}summary{grid-template-columns:1fr auto;font-size:1.45rem;gap:10px}summary small{grid-column:1/-1}article{margin-left:0}nav{gap:18px}main p{font-size:1.1rem}h1{font-size:clamp(3rem,13vw,5rem)}}
+</style>
+<header id="top"><a class="brand" href="#top">JZ<span>.</span></a><nav><a href="#writing">Writing</a><a href="#about">About</a></nav></header>
+<main><div><small>CTO at Visable &nbsp; / &nbsp; Hamburg</small><h1>Jeremy Zhao</h1><p>I lead engineering teams across Europe and China. I write about how AI changes our work, how teams make decisions, and what we build for customers.</p><a class="cta" href="#writing">Read my essays</a><a class="link" href="#about">About me</a></div>
+<svg viewBox="0 0 600 470" role="img" aria-label="Vermilion sunrise over overlapping mountain ridges drawn in fine ink lines"><defs><filter id="grain"><feTurbulence baseFrequency=".7" numOctaves="3" stitchTiles="stitch"/></filter></defs>
+<rect width="600" height="470" fill="#eceadf"/><circle cx="390" cy="137" r="87" fill="#e7522a"/>
+<g id="ranges"></g><rect width="600" height="470" filter="url(#grain)" opacity=".16" style="mix-blend-mode:multiply"/></svg></main>
+<section id="writing"><h2>Selected writing</h2>
+<details><summary><small>AI engineering</small>What happens when coding takes half the time?</summary><article>
+<p>Imagine a feature that takes ten days to reach a customer. Three days go into writing code. An AI assistant cuts those three days in half. If everything else stays the same, the customer gets the feature in eight and a half days.</p>
+<p>That’s a useful saving. It also leaves seven days I’d like to understand.</p>
+<p>I’d start with the last five features the team shipped. For each one, I’d put two dates on a timeline — when the first working version was ready and when a customer could use it. Then I’d ask the people involved what happened in between.</p>
+<p>Suppose two features sat in review because only one engineer understood the billing system. I’d pair that engineer with a second reviewer on the next change. If the delay came from a disagreement about refund rules, I’d ask product and engineering to write three example refunds together before anyone started coding.</p>
+<p>Those two teams could have identical delivery metrics. They need very different help from their manager.</p></article></details>
+<details><summary><small>Leadership</small>Making decisions across a seven-hour time difference</summary><article>
+<p>At 10 a.m. on a winter morning in Hamburg, it’s already 5 p.m. in China. A simple “Let’s discuss this after lunch” can move a decision into tomorrow.</p>
+<p>My rule of thumb is to spend the overlap on decisions that need a conversation. A status update can travel overnight. A disagreement over launch risk often needs a few minutes together.</p>
+<p>Here’s how I’d write a handoff for a search release. “We can launch on Thursday if we keep the current ranking for new accounts. I recommend that option because we have too little test data for those customers. Can the search lead confirm by 10 a.m. Hamburg time whether we can separate those accounts?”</p>
+<p>That gives the next team a specific question, a proposed answer and a reason to challenge it. Once the decision is made, I want it written down where a colleague who missed the call can find it. The cost of a missing sentence can be another day.</p></article></details>
+<details><summary><small>Marketplaces</small>What counts as a good B2B search result?</summary><article>
+<p>Two buyers search for “stainless steel tubing.” One needs a sample next week. The other needs a certified supplier who can deliver every month for three years.</p>
+<p>They might click the same listing. Only one of them may have found a supplier who can help.</p>
+<p>When reviewing a ranking change, I’d look at three moments in that journey. Did the buyer find a plausible supplier? Did they send a request the supplier could actually fulfil? Did they get a useful reply?</p>
+<p>Each question points to a different product decision. If buyers click frequently but leave when they discover a minimum order size, putting that number directly in the results might reduce clicks. It might also save buyers time and spare suppliers a stack of unsuitable requests.</p>
+<p>That’s a trade I’d happily test. I’d compare qualified conversations per search alongside clicks, then read a sample of the unsuccessful exchanges to understand what the numbers missed.</p></article></details></section>
+<section id="about"><h2>About me</h2><div><p>I’m Rongxun Zhao. I go by Jeremy. I’m based in Hamburg, Germany, where I serve as CTO at Visable. Before joining Visable, I worked in technology leadership at Alibaba.</p><p>My work spans B2B marketplaces, search, data platforms and the way engineering teams use AI. One question connects these interests for me. How do we know when a technical improvement has made someone’s day easier?</p><p>Away from work, I run trails, swim and explore cities with a camera. I’m also learning German, which gives me plenty of practice asking people to explain things a second time.</p></div></section>
+<footer>© Jeremy Zhao<a href="#top">Back to top</a></footer>
+<script>
+const g=document.querySelector('#ranges')
+let seed=9
+function rand(){seed=seed*16807%2147483647;return seed/2147483647}
+const ridges=[[156,194,163,216,185,158,198,156,208,173,124],[120,158,198,219,251,216,235,194,177,200,155],[176,201,221,254,286,268,252,282,249,221,197],[308,288,319,333,317,295,280,254,221,203,182],[223,243,272,312,329,369,389,371,348,306,289],[410,402,378,396,419,390,360,338,288,270,236]]
+ridges.forEach((ys,i)=>{
+function line(a,b,n){if(!n)return [a];let m=(a+b)/2+(rand()-.5)*Math.pow(1.63,n);return line(a,m,n-1).concat(line(m,b,n-1))}
+let v=ys.slice(1).flatMap((b,j)=>line(ys[j],b,6)).concat(ys.at(-1))
+function path(d,fill,stroke,w){let p=document.createElementNS(g.namespaceURI,'path');p.setAttribute('d',d);p.setAttribute('fill',fill);p.setAttribute('stroke',stroke);p.setAttribute('stroke-width',w);g.append(p)}
+path('M'+v.map((y,x)=>[x*.9375,y]).join('L')+'V480H0Z',['#c7cebf','#9bafaa','#759699','#456e79','#224d5c','#0c3040'][i],'none',0)
+for(let j=0;j<90;j++){let t=j*2.7;let d='M';for(let k=0;k<=640;k+=2){let x=k*.9375;d+=x+','+(v[k]*(1-j/160)+t*1.72+Math.sin(k/30+j/12)*j*.23).toFixed(1)+' '}path(d,'none',i<3?'#344d544d':'#f9edd64a',.65)}
+})
+</script></html>
