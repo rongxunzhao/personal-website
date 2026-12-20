@@ -1,0 +1,11 @@
+country: Germany
+city: Hamburg
+title: The city I call home
+cover: 01.webp
+featured: true
+order: 1
+captions:
+  01.webp: The last sail
+  02.webp: Between two lights
+  03.webp: A city reflected
+  04.webp: On my way home
