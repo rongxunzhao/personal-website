@@ -73,8 +73,25 @@ nav a,.cta{white-space:nowrap}
 }
 .hero-links{display:flex;align-items:center;gap:12px 22px;flex-wrap:wrap;margin-top:24px}.hero-links a{white-space:nowrap;display:inline-flex;align-items:center;min-height:44px}.hero-links .cta{margin:0}
 @media(max-width:540px),(min-width:781px) and (max-width:980px){.hero-links{display:grid;grid-template-columns:max-content max-content;gap:6px 22px}.hero-links .cta{grid-column:1/-1;justify-self:start}}
+
+#patents{border:0}
+#patents p{margin:0 0 1.6em}
+.patent{display:grid;grid-template-columns:6% 23% 1fr auto;align-items:center;padding:21px 0;border-top:1px solid #87939d66}
+.patent strong{font:normal clamp(23px,2.2vw,32px) Georgia;letter-spacing:-.02em}
+.patent span{font-size:15px}
+.patent em{font:14px Arial}
+.patent:focus-visible{outline:2px solid var(--red)}
+@media(max-width:780px){
+nav{flex-wrap:wrap;font-size:clamp(10px,3vw,14px)}
+.patent{grid-template-columns:10% 1fr auto;row-gap:4px;padding:17px 0}
+.patent small,.patent em{grid-row:1/3}
+.patent em{grid-column:3;font-size:20px}
+.patent em span{display:none}
+.patent strong{grid-column:2;font-size:clamp(19px,5.6vw,26px)}
+.patent>span{font-size:13px}
+}
 </style>
-<header id=top><a class=logo href=#top>JZ<b>.</b></a><nav><a href=#about>About</a><a href=#writing>Writing</a><a href=#life>Beyond work</a><a href=#photography>Photography</a></nav><button id="theme" type="button" aria-label="Dark mode" aria-pressed="false">Dark ◐</button></header>
+<header id=top><a class=logo href=#top>JZ<b>.</b></a><nav><a href=#about>About</a><a href=#patents>Patents</a><a href=#writing>Writing</a><a href=#life>Beyond work</a><a href=#photography>Photography</a></nav><button id="theme" type="button" aria-label="Dark mode" aria-pressed="false">Dark ◐</button></header>
 <script>
 (() => {
  const key='jz-theme', button=document.getElementById('theme');
@@ -93,6 +110,10 @@ nav a,.cta{white-space:nowrap}
 </script>
 <main class=pair><div><small>Hamburg, Germany &nbsp; / &nbsp; Engineering leadership</small><h1>Jeremy Zhao<b>.</b></h1><strong>CTO at Visable &nbsp; · &nbsp; Formerly at Alibaba</strong><p>I build and lead engineering organizations across Europe and China, driving AI-native transformation and connecting technology with business growth.</p><div class="hero-links"><a class=cta href=#writing>Read my essays ↓</a> <a href="https://www.linkedin.com/in/rongxun-zhao-12825527/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a> <a href=#contact>Get in touch ↗</a></div></div><img src="images/portrait.webp" alt="Jeremy Zhao in a navy suit"></main>
 <aside><section id=about class=pair><div><small>About me</small><h2>Two time zones,<br>one team.</h2><p>I’m Rongxun Zhao. I go by Jeremy. I live in Hamburg and lead technology at Visable, where we help businesses find suppliers.</p><p>At Alibaba and now at Visable, I’ve been drawn to the questions that sit between engineering and management. How do you know if a search result helped a buyer? How can a team in China move a decision forward while Hamburg is asleep?</p></div><img loading=lazy src="images/bled-profile.webp" alt="Jeremy overlooking Lake Bled"></section></aside>
+<section id=patents aria-labelledby=patent-title><small>Innovation</small><h2 id=patent-title>Selected patents</h2><p>These applications list me as an inventor under my full name, Rongxun Zhao.</p><a class=patent href="https://patents.google.com/patent/EP4826565A1/en?inventor=Rongxun+ZHAO" target="_blank" rel="noopener noreferrer"><small>01</small><span>Europe</span><strong>EP 4826565 A1</strong><em><span>Google Patents </span>↗</em></a>
+<a class=patent href="https://patents.google.com/patent/US20260330500A1/en?inventor=Rongxun+ZHAO" target="_blank" rel="noopener noreferrer"><small>02</small><span>United States</span><strong>US 20260330500 A1</strong><em><span>Google Patents </span>↗</em></a>
+<a class=patent href="https://patents.google.com/patent/EP4817011A1/en?inventor=Rongxun+ZHAO" target="_blank" rel="noopener noreferrer"><small>03</small><span>Europe</span><strong>EP 4817011 A1</strong><em><span>Google Patents </span>↗</em></a>
+</section>
 <section id=writing><small>Field notes</small><h2>Selected writing</h2>{{POSTS}}</section>
 <section class=pair id=life><div><small>Beyond work</small><h2>On foot, with a camera.</h2><p>I run along the water in Hamburg, head for the trails when I can, and swim. I’m also learning German, one everyday conversation at a time.</p><p>In Doha, a long layover gave me a morning to walk the waterfront. What stayed with me was the light slipping past a white tower and across an almost empty street.</p></div><img loading=lazy src="images/doha-profile.webp" alt="Jeremy on the Doha waterfront"></section>
 <section id=photography><small>Photography</small><h2>Through my lens</h2>Cities, landscapes and the quiet moments in between.<div id=photos>{{FEATURED}}</div><p><a class=cta href="/photography/">View all photography →</a></p></section>
